@@ -1,5 +1,7 @@
 {
   "version": "0.1.0",
-  "changelog": "Prima versiune Vexion Golden",
-  "edition": "Golden"
+  "changelog": "Welcome to Vexion Golden. Your system is up to date.",
+  "edition": "Vexion Golden",
+  "status": "Stable",
+  "message": "No new updates are available."
 }
