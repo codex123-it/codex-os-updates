@@ -1,5 +1,0 @@
-CODEX OS UPDATE TEST
-Version: 0.1.1
-Source: GitHub
-Transfer: CODEX Host Bridge
-Storage: ATA test disk
