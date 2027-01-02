@@ -1,7 +1,9 @@
 {
-  "version": "0.1.0",
-  "changelog": "Welcome to Vexion Golden. Your system is up to date.",
-  "edition": "Vexion Golden",
+  "version": "0.1.1",
+  "changelog": "VEXION Update improvements, version checking and secure package installation.",
+  "edition": "VEXION Golden",
   "status": "Stable",
-  "message": "No new updates are available."
+  "message": "VEXION OS update 0.1.1 is available.",
+  "package_url": "https://raw.githubusercontent.com/codex123-it/VEXION-OS-GOLDEN-UPDATE/main/updates/v0.1.1/update.zip",
+  "sha256": "c51bf387c1aff04b3b9a3c18deaf4795bcc845aa6d5beb49fc2983db1873b2da"
 }
