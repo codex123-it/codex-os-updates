@@ -1,0 +1,21 @@
+{
+  "catalog_version": 1,
+  "products": [
+    {
+      "id": "vexion-dark",
+      "name": "VEXION Dark",
+      "category": "theme",
+      "description": "Official VEXION dark desktop theme.",
+      "version": "1.0.0",
+      "package": "themes/vexion-dark.zip"
+    },
+    {
+      "id": "vexion-wallpapers",
+      "name": "VEXION Wallpapers",
+      "category": "wallpaper",
+      "description": "Official VEXION wallpaper collection.",
+      "version": "1.0.0",
+      "package": "wallpapers/vexion-wallpapers.zip"
+    }
+  ]
+}
